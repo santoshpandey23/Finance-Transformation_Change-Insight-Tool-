@@ -1,0 +1,21 @@
+Change_ID,Stakeholder,Work_Impact,Skill_Impact,Behavior_Impact
+CHG-001,AP Analyst,5,4,4
+CHG-001,Procurement User,2,2,2
+CHG-001,Finance Controller,3,3,2
+CHG-002,Vendor Master Analyst,4,3,3
+CHG-002,Supplier,3,2,2
+CHG-003,GL Accountant,5,4,4
+CHG-003,Controller,4,3,3
+CHG-004,Reporting Analyst,4,3,3
+CHG-005,Collections Analyst,5,4,4
+CHG-005,Sales Operations,2,2,2
+CHG-006,Cash Application Analyst,5,4,3
+CHG-007,FP&A Analyst,5,5,4
+CHG-007,Business Finance Partner,3,3,3
+CHG-008,Reporting Analyst,4,3,3
+CHG-009,Treasury Analyst,4,4,3
+CHG-010,Tax Analyst,4,3,2
+CHG-011,Control Owner,4,3,3
+CHG-011,Internal Audit,3,2,2
+CHG-012,Employee,2,1,1
+CHG-012,Expense Auditor,3,2,2
